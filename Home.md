@@ -42,3 +42,8 @@
      * In case the HttpConnector instance return true for isAssync, this
 	   should deffer to it for assync way of connection.
    * Maybe use AbstractFactory to attach connection management objects propertly?
+ * Use single listener class with **success**, **connection** and **error** processing as separated processes.
+   * connection with http connection code.
+   * success with parsed content. define parsing and translation sub-systems.
+   * error in case of throwable.
+   * define pre-condition assync check returning a boolean
