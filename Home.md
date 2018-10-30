@@ -47,3 +47,4 @@
    * success with parsed content. define parsing and translation sub-systems.
    * error in case of throwable.
    * define pre-condition assync check returning a boolean
+ * Automatically implement configurable number of tentatives in case of connection Exception.
