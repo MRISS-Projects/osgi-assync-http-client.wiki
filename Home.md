@@ -29,8 +29,8 @@
    implement a default server which will be parent of all service methods by default
    * inject children service methods into the server using iPojo default injection
      for collections ???
- * Implement configurator class with fluid API and initial HTTP connectin 
-   configuration (timeout, connection method, etc.)
+ * Implement configurator class with fluid API and initial HTTP connection 
+   configuration (timeout, connection method, response codes to handle etc.)
  * Three layers of default configurator objects following the same fluid interface:
    * per server
    * per method
@@ -48,3 +48,5 @@
    * error in case of throwable.
    * define pre-condition assync check returning a boolean
  * Automatically implement configurable number of tentatives in case of connection Exception.
+ * Allows direct connection by GET using jsessionid parameter. Handle exceptions where method calls use this method, in despite of login process is already completed.
+ * Encapsulate login/session creation process using JAAS.
