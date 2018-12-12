@@ -47,7 +47,8 @@
    * success with parsed content. define parsing and translation sub-systems.
    * error in case of throwable.
    * define pre-condition assync check returning a boolean
-   * define a more complete workflow having progress information, in case of multiple items send using multiple connections. Investigate a "method collection" decorator to implement this.
+   * define a more complete workflow having progress information, in case of sending multiple items using multiple connections. Investigate a "method collection" decorator to implement this.
+     * Method type allowing execution of multiple method calls or calling the same method multiple times with different parameters.
  * Automatically implement configurable number of tentatives in case of connection Exception.
  * Allows direct connection by GET using jsessionid parameter. Handle exceptions where method calls use this method, in despite of login process is already completed.
  * Encapsulate login/session creation process using JAAS.
