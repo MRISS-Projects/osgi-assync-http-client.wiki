@@ -36,7 +36,7 @@
    * per method
    * per connection
  * Two object to configure connections, per server
-   * HttpConnector (commons-http, java URL.connect, AssyncHttpApi)
+   * HttpConnector (commons-http, java URL.connect, [Async Http Client](https://github.com/AsyncHttpClient/async-http-client))
      * Connector shoud return if it is assync or not
    * HttpAssyncProvider (implementation of an assync http connection)
      * In case the HttpConnector instance return true for isAssync, this
